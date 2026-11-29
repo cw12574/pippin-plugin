@@ -6,6 +6,7 @@
   "documentationUrl": "https://pippin.chat/agents.md",
   "repository": "https://github.com/cw12574/pippin-plugin",
   "supportUrl": "https://github.com/cw12574/pippin-plugin/issues",
+  "privacyPolicyUrl": "https://pippin.chat/privacy",
   "icon": ".claude-plugin/icon.png",
   "author": { "name": "Pippin", "url": "https://pippin.chat" },
   "keywords": ["phone", "notifications", "approvals", "remote", "mobile"]
