@@ -1,0 +1,10 @@
+{
+  "name": "pippin",
+  "version": "0.1.0",
+  "description": "Claude messages you on your phone when it needs you: questions, approvals and results. Scan one QR code, no app or account, end-to-end encrypted.",
+  "homepage": "https://pippin.chat",
+  "documentationUrl": "https://pippin.chat/agents.md",
+  "icon": ".claude-plugin/icon.png",
+  "author": { "name": "Pippin", "url": "https://pippin.chat" },
+  "keywords": ["phone", "notifications", "approvals", "remote", "mobile"]
+}
