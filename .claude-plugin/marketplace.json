@@ -1,0 +1,15 @@
+{
+  "name": "pippin",
+  "description": "Message your agents from your phone",
+  "owner": {
+    "name": "Pippin",
+    "url": "https://pippin.chat"
+  },
+  "plugins": [
+    {
+      "name": "pippin",
+      "source": "./plugins/pippin",
+      "description": "Reach you on your phone: questions, approvals and results, end-to-end encrypted. Scan one QR code, no app or account."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pippin": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/pippin.mjs", "mcp"]
+    }
+  }
+}
