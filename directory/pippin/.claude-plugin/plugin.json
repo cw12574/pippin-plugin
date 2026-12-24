@@ -1,13 +1,21 @@
 {
   "name": "pippin",
-  "version": "0.1.0",
-  "description": "Claude messages you on your phone when it needs you: questions, approvals and results. Scan one QR code, no app or account, end-to-end encrypted.",
+  "version": "0.2.0",
+  "description": "When you're away, Claude puts its questions on a private list you answer from your phone, keeps working, and reads your answers on its next run. Free, no account.",
   "homepage": "https://pippin.chat",
-  "documentationUrl": "https://pippin.chat/agents.md",
+  "documentationUrl": "https://pippin.chat/asks.md",
   "repository": "https://github.com/cw12574/pippin-plugin",
   "supportUrl": "https://github.com/cw12574/pippin-plugin/issues",
   "privacyPolicyUrl": "https://pippin.chat/privacy",
   "icon": ".claude-plugin/icon.png",
-  "author": { "name": "Pippin", "url": "https://pippin.chat" },
-  "keywords": ["phone", "notifications", "approvals", "remote", "mobile"]
+  "author": {
+    "name": "Pippin",
+    "url": "https://pippin.chat"
+  },
+  "keywords": [
+    "phone",
+    "questions",
+    "human-in-the-loop",
+    "async"
+  ]
 }

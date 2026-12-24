@@ -1,6 +1,6 @@
 {
   "name": "pippin",
-  "description": "Message your agents from your phone",
+  "description": "Answer your agent's questions from your phone",
   "owner": {
     "name": "Pippin",
     "url": "https://pippin.chat"
@@ -9,7 +9,7 @@
     {
       "name": "pippin",
       "source": "./plugins/pippin",
-      "description": "Reach you on your phone: questions, approvals and results, end-to-end encrypted. Scan one QR code, no app or account."
+      "description": "When you're away, Claude puts its questions on a private list you answer from your phone, keeps working, and reads your answers on its next run. Free, no account."
     }
   ]
 }
